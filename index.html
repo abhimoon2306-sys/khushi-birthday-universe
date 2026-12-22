@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Two Souls, One Universe ❤️</title>
+
+    <meta name="description" content="A little universe created by Abhi, especially for Khushi.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div class="grain"></div>
+    <div id="stars"></div>
+    <div id="shootingStars"></div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="backgroundMusic" loop preload="metadata">
+        <source src="assets/music/romantic.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-toggle" id="musicToggle" aria-label="Play music">
+        <span id="musicIcon">♫</span>
+        <span id="musicText">Play our music</span>
+    </button>
+
+
+    <!-- 01: INTRO -->
+    <section class="page-section active intro-section" id="intro">
+
+        <div class="intro-content reveal">
+
+            <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+            <div class="orbit">
+                <div class="orbit-ring"></div>
+                <div class="orbit-ring orbit-ring-two"></div>
+                <div class="orbit-star">✦</div>
+            </div>
+
+            <h1>
+                Welcome to<br>
+                <span>Your Universe</span>
+            </h1>
+
+            <p class="intro-description">
+                Somewhere between a million stars,<br>
+                there is a universe made just for you.
+            </p>
+
+            <button class="main-button" data-next="birthday">
+                Enter Your Universe <span>→</span>
+            </button>
+
+            <p class="small-note">Made with love, by Abhi ❤️</p>
+
+        </div>
+
+        <div class="bottom-scroll">
+            <span>SCROLL THROUGH OUR LITTLE STORY</span>
+            <span class="scroll-arrow">↓</span>
+        </div>
+
+    </section>
+
+
+    <!-- 02: BIRTHDAY -->
+    <section class="page-section birthday-section" id="birthday">
+
+        <div class="section-content reveal">
+
+            <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+
+            <h2 class="birthday-heading">
+                Happy Birthday,
+                <span>Khushi</span>
+            </h2>
+
+            <p class="section-description">
+                The world became a little more beautiful
+                on 23 December 2006.
+            </p>
+
+            <div class="cake-area">
+
+                <div class="cake-glow"></div>
+
+                <div class="cake">
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+                </div>
+
+            </div>
+
+            <p class="wish-text" id="wishText">
+                Close your eyes and make a wish...
+            </p>
+
+            <button class="main-button" id="wishButton">
+                Make a Wish ✨
+            </button>
+
+            <p class="small-note" id="wishMessage"></p>
+
+            <button class="text-button" data-next="special">
+                Continue our story ↓
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 03: SPECIAL CONNECTION -->
+    <section class="page-section special-section" id="special">
+
+        <div class="section-content reveal">
+
+            <p class="eyebrow">MAYBE THE UNIVERSE PLANNED THIS</p>
+
+            <h2>
+                Two birthdays.<br>
+                <span>One special connection.</span>
+            </h2>
+
+            <div class="birthday-cards">
+
+                <div class="birthday-card">
+                    <span class="card-symbol">☀</span>
+                    <p>ABHI</p>
+                    <h3>23 June 2005</h3>
+                    <span>Summer soul</span>
+                </div>
+
+                <div class="birthday-heart">♡</div>
+
+                <div class="birthday-card">
+                    <span class="card-symbol">☾</span>
+                    <p>KHUSHI</p>
+                    <h3>23 December 2006</h3>
+                    <span>Winter magic</span>
+                </div>
+
+            </div>
+
+            <p class="special-message">
+                Different months, different seasons,<br>
+                but the same date — the 23rd.
+            </p>
+
+            <p class="special-message highlight">
+                Maybe some things are written in the stars. ✨
+            </p>
+
+            <button class="main-button" data-next="memories">
+                Discover Our Memories →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 04: MEMORIES -->
+    <section class="page-section memories-section" id="memories">
+
+        <div class="section-content wide-content reveal">
+
+            <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+
+            <h2>
+                Our Little
+                <span>Memory Gallery</span>
+            </h2>
+
+            <p class="section-description">
+                Every picture has a story.
+                Every story has a special place in my heart.
+            </p>
+
+            <div class="gallery" id="gallery"></div>
+
+            <p class="gallery-note">
+                12 moments. Countless feelings. One favourite person.
+            </p>
+
+            <button class="main-button" data-next="story">
+                There's More to Our Story →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 05: OUR STORY -->
+    <section class="page-section story-section" id="story">
+
+        <div class="section-content reveal">
+
+            <p class="eyebrow">A STORY I NEVER WANT TO END</p>
+
+            <h2>
+                Our Little
+                <span>Timeline</span>
+            </h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">✦</div>
+                    <div>
+                        <span class="timeline-label">THE BEGINNING</span>
+                        <h3>When our story started</h3>
+                        <p>
+                            Two people, countless conversations,
+                            and a beautiful beginning.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">♡</div>
+                    <div>
+                        <span class="timeline-label">THE MEMORIES</span>
+                        <h3>Little moments became everything</h3>
+                        <p>
+                            Smiles, laughter, silly conversations
+                            and memories worth keeping forever.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">∞</div>
+                    <div>
+                        <span class="timeline-label">OUR JOURNEY</span>
+                        <h3>Still choosing each other</h3>
+                        <p>
+                            Through every season, every chapter,
+                            and every little adventure.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="main-button" data-next="letter">
+                Read Something Special 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 06: LOVE LETTER - MY MOON EDITION -->
+    <section class="page-section letter-section" id="letter">
+
+        <div class="section-content reveal">
+
+            <p class="eyebrow">A MESSAGE FOR MY MOON 🌙</p>
+
+            <h2>
+                A Letter
+                <span>For My Moon</span>
+            </h2>
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper">
+
+                    <p class="letter-date">23 DECEMBER</p>
+
+                    <h3>My dearest Khushi,</h3>
+
+                    <p>
+                        You know why I call you my moon?
+                        Because even in a sky full of beautiful stars,
+                        my eyes will always search for the moon.
+                    </p>
+
+                    <p>
+                        You are my first love, my first girlfriend,
+                        and the first person who made me understand
+                        how special it feels to have someone
+                        so close to your heart.
+                    </p>
+
+                    <p>
+                        And when I call you my last love,
+                        I mean that I don't want to look for
+                        another love story. I want to keep
+                        writing ours, with you, again and again.
+                    </p>
+
+                    <p>
+                        Just like the moon stays beautiful
+                        through every phase, I hope we stay
+                        together through every phase of life.
+                        On your brightest days and even on
+                        your difficult ones, I want to be there.
+                    </p>
+
+                    <p>
+                        I may not always have the perfect words,
+                        and I may not always know how to express
+                        everything I feel, but one thing I know:
+                        you are incredibly precious to me.
+                    </p>
+
+                    <p>
+                        Happy Birthday, my moon.
+                        Keep shining, keep smiling,
+                        and never forget how much you mean to me.
+                    </p>
+
+                    <p class="letter-signature">
+                        Your first and forever admirer,<br>
+                        Abhi ❤️
+                    </p>
+
+                </div>
+
+                <div class="envelope-front">
+                    <div class="envelope-heart">♡</div>
+                </div>
+
+            </div>
+
+            <button class="main-button" id="letterButton">
+                Open My Letter 💌
+            </button>
+
+            <p class="small-note" id="letterHint">
+                A little message, written just for you.
+            </p>
+
+            <button class="text-button" data-next="anniversary">
+                One More Surprise ↓
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 07: ANNIVERSARY -->
+    <section class="page-section anniversary-section" id="anniversary">
+
+        <div class="section-content reveal">
+
+            <p class="eyebrow">AND OUR STORY CONTINUES...</p>
+
+            <div class="anniversary-symbol">∞</div>
+
+            <h2>
+                Two Years of
+                <span>Us</span>
+            </h2>
+
+            <p class="section-description">
+                January 1 — another beautiful chapter
+                in our story.
+            </p>
+
+            <div class="anniversary-message">
+                <span>365 DAYS OF MEMORIES</span>
+                <h3>And a lifetime of dreams ahead.</h3>
+                <p>
+                    Here's to more laughter, more adventures,
+                    more pictures, more love and more moments
+                    that become our favourite memories.
+                </p>
+            </div>
+
+            <button class="main-button" data-next="final">
+                One Last Thing ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- 08: FINAL -->
+    <section class="page-section final-section" id="final">
+
+        <div class="final-content reveal">
+
+            <p class="eyebrow">IF I HAD TO CHOOSE AGAIN...</p>
+
+            <div class="final-star">☾</div>
+
+            <h2>
+                In every universe,<br>
+                I'd still <span>choose my moon.</span>
+            </h2>
+
+            <p class="final-name">
+                Happy Birthday, Khushi ❤️
+            </p>
+
+            <div class="final-divider"></div>
+
+            <p class="final-message">
+                My first love. My last love. My moon. 🌙
+            </p>
+
+            <p class="footer-note">
+                A little universe created by Abhi.
+            </p>
+
+            <button class="text-button" id="restartButton">
+                ↺ Experience it again
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="lightbox-close" id="lightboxClose">×</button>
+
+        <button class="lightbox-arrow previous" id="previousPhoto">‹</button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Our memory" id="lightboxImage">
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxCaption"></p>
+        </div>
+
+        <button class="lightbox-arrow next" id="nextPhoto">›</button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
